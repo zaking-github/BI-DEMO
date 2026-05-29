@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 1180px;
+  background: #08111b;
+  color: #dbe7f3;
+  font-family:
+    Inter,
+    "Segoe UI",
+    "Microsoft YaHei",
+    Arial,
+    sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: #08111b;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 20px;
+  border-bottom: 1px solid rgba(101, 132, 162, 0.26);
+  background: #0a1420;
+  color: #e8f3ff;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.2;
+}
+
+.brand .anticon {
+  color: #55c7ff;
+  font-size: 24px;
+}
+
+.brand strong {
+  display: block;
+  color: #e8f3ff;
+  font-size: 17px;
+  letter-spacing: 0;
+}
+
+.brand span {
+  display: block;
+  margin-top: 4px;
+  color: #8fa5ba;
+  font-size: 12px;
+}
+
+.top-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9db7cf;
+}
+
+.clock {
+  min-width: 168px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.side-nav {
+  min-height: calc(100vh - 60px);
+  border-right: 1px solid rgba(101, 132, 162, 0.22);
+  background: #07101b !important;
+}
+
+.side-nav .ant-layout-sider-children,
+.side-nav .ant-menu {
+  background: #07101b;
+}
+
+.side-nav .ant-menu {
+  padding: 8px 8px;
+}
+
+.side-nav .ant-menu-item {
+  height: 42px;
+  margin: 4px 0;
+  border-radius: 6px;
+  color: #9fb2c4;
+}
+
+.side-nav .ant-menu-item-selected {
+  background: linear-gradient(90deg, #1457a8 0%, #0d7db8 100%) !important;
+  color: #ffffff;
+}
+
+.side-nav .ant-menu-item-selected::after {
+  display: none;
+}
+
+.content-area {
+  min-height: calc(100vh - 60px);
+  padding: 14px 16px 18px;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(180deg, #0b1623 0%, #08111b 100%);
+  background-size: 100% 100%, 24px 24px, 24px 24px, 100% 100%;
+}
+
+.page-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.panel {
+  border: 1px solid rgba(105, 133, 161, 0.28);
+  border-radius: 6px;
+  background: rgba(10, 22, 35, 0.96);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(105, 133, 161, 0.22);
+  background: linear-gradient(180deg, rgba(23, 42, 61, 0.92), rgba(12, 25, 39, 0.72));
+}
+
+.panel-title {
+  margin: 0;
+  color: #f0f6fc;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.panel-body {
+  padding: 14px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ant-table-wrapper .ant-table,
+.ant-table-wrapper .ant-table-thead > tr > th,
+.ant-table-wrapper .ant-table-tbody > tr > td {
+  background: #0d1c31;
+  color: #d8e6f5;
+  border-color: rgba(108, 161, 210, 0.16);
+}
+
+.ant-btn {
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.ant-tag {
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.ant-modal .ant-modal-content {
+  border: 1px solid rgba(105, 133, 161, 0.34);
+  border-radius: 6px;
+  background: #0c1724;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.46);
+}
+
+.ant-modal .ant-modal-confirm-title,
+.ant-modal .ant-modal-confirm-content,
+.ant-modal .ant-modal-title {
+  color: #edf5fc !important;
+}
+
+.ant-modal .ant-modal-confirm-content {
+  color: #a8bacb !important;
+}
+
+.ant-modal .ant-modal-confirm-btns .ant-btn-default {
+  border-color: rgba(127, 151, 174, 0.42);
+  background: #132235;
+  color: #dce8f3;
+}
+
+.ant-modal .ant-modal-confirm-btns .ant-btn-primary {
+  border-color: #2689d6;
+  background: #176fb8;
+}
+
+.ant-table-wrapper .ant-table-thead > tr > th {
+  color: #9fc5e8;
+}
+
+.ant-form-item-label > label,
+.ant-checkbox-wrapper,
+.ant-radio-wrapper,
+.ant-statistic-title {
+  color: #a9bed3 !important;
+}
+
+.ant-statistic-content,
+.ant-card,
+.ant-card-head-title {
+  color: #e8f3ff !important;
+}
+
+.ant-card {
+  border-color: rgba(108, 161, 210, 0.22);
+  background: rgba(11, 27, 47, 0.92);
+}
